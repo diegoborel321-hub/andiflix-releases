@@ -1,0 +1,4 @@
+{
+  "_ajuda": "Repositórios padrão do Andiflix. Cada item pode ter: name (nome exibido) + info (URL do addons.xml) + datadir (URL da pasta de zips), OU name + zip (URL do repository.*.zip). O app lê este arquivo em toda abertura e adiciona o que estiver faltando em todos os aparelhos.",
+  "repos": []
+}
